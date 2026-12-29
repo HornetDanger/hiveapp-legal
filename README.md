@@ -1,5 +1,5 @@
-# HiveappROS — Legal
+# Kuver — Legal
 
-Public legal documents for the HiveappROS Personel app.
+Public legal documents for the Kuver Ekip app.
 
 - [Privacy Policy / Gizlilik Politikası](https://hornetdanger.github.io/hiveapp-legal/)
